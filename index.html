@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRESIA TECH | Gear Profile Dresser & Diamond Dressing Technology</title>
+  <meta name="description" content="DRESIA TECH specializes in Design, Engineering, Sourcing, Assembly, and Trading of Gear Profile Dressers, Diamond Dressers, Dresser Assemblies, and Gear Grinding Dressing Tools in Chennai, India." />
+
+  <!-- Google Fonts: Barlow for Industrial Headings & Inter for Clean Body Text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration for Brand Palette & Typography -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0A192C',
+              800: '#0F2540',
+              700: '#1B365D',
+              600: '#26497A',
+            },
+            copper: {
+              400: '#E09B6F',
+              500: '#D48A5C',
+              600: '#C27849',
+              700: '#A66136',
+            },
+            steel: {
+              50: '#F8FAFC',
+              100: '#F1F5F9',
+              200: '#E2E8F0',
+              500: '#64748B',
+              900: '#0F172A',
+            }
+          },
+          fontFamily: {
+            heading: ['Barlow', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Technical Blueprint Grid Overlay */
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .blueprint-grid-light {
+      background-image:
+        linear-gradient(to right, rgba(15, 37, 64, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 37, 64, 0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    /* Subtle floating animation for hero callouts */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 5s ease-in-out 2.5s infinite;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1B365D;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C27849;
+    }
+  </style>
+</head>
+<body class="font-sans text-steel-900 bg-white antialiased selection:bg-copper-500 selection:text-white">
+
+  <!-- =========================================================
+       1. STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-steel-200 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo & Name -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <!-- Custom Inline SVG Logo inspired by DRESIA TECH Emblem -->
+          <svg class="w-12 h-12 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Dresia Tech Logo">
+            <!-- Outer Gear Arc forming the D -->
+            <path d="M26 20H52C69.6731 20 82 32.3269 82 50C82 67.6731 69.6731 80 52 80H26V20Z" stroke="#0F2540" stroke-width="8" stroke-linejoin="round"/>
+            <!-- Gear Teeth on Left Side -->
+            <rect x="13" y="25" width="9" height="8" rx="1.5" fill="#0F2540"/>
+            <rect x="10" y="46" width="12" height="8" rx="1.5" fill="#0F2540"/>
+            <rect x="13" y="67" width="9" height="8" rx="1.5" fill="#0F2540"/>
+            <rect x="20" y="13" width="8" height="9" rx="1.5" transform="rotate(-20 20 13)" fill="#0F2540"/>
+            <rect x="20" y="77" width="8" height="9" rx="1.5" transform="rotate(20 20 77)" fill="#0F2540"/>
+            <!-- Faceted Silver Diamond Inside -->
+            <polygon points="38,44 45,35 59,35 66,44 52,65" fill="#E2E8F0" stroke="#1B365D" stroke-width="2" stroke-linejoin="round"/>
+            <polygon points="38,44 66,44 52,65" fill="#CBD5E1"/>
+            <polygon points="45,35 52,44 59,35" fill="#FFFFFF"/>
+            <line x1="45" y1="35" x2="52" y2="65" stroke="#64748B" stroke-width="1.2"/>
+            <line x1="59" y1="35" x2="52" y2="65" stroke="#64748B" stroke-width="1.2"/>
+            <!-- Dressing Tool Accent Top-Right -->
+            <path d="M72 28L86 14L91 19L77 33L72 28Z" fill="#1B365D"/>
+            <polygon points="86,14 94,11 91,19" fill="#C27849"/>
+            <!-- Copper/Bronze Precision Swoosh -->
+            <path d="M22 84C48 76 76 62 88 38" stroke="#C27849" stroke-width="4.5" stroke-linecap="round"/>
+          </svg>
+          <div class="leading-tight">
+            <span class="block font-heading font-extrabold text-2xl tracking-wider text-navy-800">DRESIA <span class="text-copper-600">TECH</span></span>
+            <span class="block text-[10px] sm:text-[11px] font-semibold uppercase tracking-widest text-steel-500">Diamond Dressing Technology</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-8" aria-label="Primary Navigation">
+          <a href="#home" class="text-sm font-medium text-steel-900 hover:text-copper-600 transition-colors">Home</a>
+          <a href="#capabilities" class="text-sm font-medium text-steel-900 hover:text-copper-600 transition-colors">Capabilities</a>
+          <a href="#products" class="text-sm font-medium text-steel-900 hover:text-copper-600 transition-colors">Products</a>
+          <a href="#why-us" class="text-sm font-medium text-steel-900 hover:text-copper-600 transition-colors">Why Us</a>
+          <a href="#contact" class="text-sm font-medium text-steel-900 hover:text-copper-600 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-navy-800 hover:bg-copper-600 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-all duration-200">
+            <span>Request Quote</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger Button -->
+          <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-navy-800 hover:bg-steel-100 focus:outline-none" aria-label="Toggle Menu" aria-expanded="false">
+            <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-steel-200 shadow-lg">
+      <div class="px-4 pt-3 pb-5 space-y-2">
+        <a href="#home" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-steel-900 hover:bg-steel-100 hover:text-copper-600">Home</a>
+        <a href="#capabilities" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-steel-900 hover:bg-steel-100 hover:text-copper-600">Capabilities</a>
+        <a href="#products" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-steel-900 hover:bg-steel-100 hover:text-copper-600">Products</a>
+        <a href="#why-us" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-steel-900 hover:bg-steel-100 hover:text-copper-600">Why Us</a>
+        <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-steel-900 hover:bg-steel-100 hover:text-copper-600">Contact</a>
+        <div class="pt-2">
+          <a href="#contact" class="mobile-link flex items-center justify-center gap-2 w-full bg-navy-800 hover:bg-copper-600 text-white font-semibold px-4 py-3 rounded-lg transition-colors">
+            Request Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION
+  ========================================================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 text-white">
+    <!-- Blueprint Grid Overlay -->
+    <div class="absolute inset-0 blueprint-grid pointer-events-none"></div>
+    <!-- Subtle Copper Ambient Glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-copper-600/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-32 -left-24 w-80 h-80 bg-blue-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-sm">
+            <span class="w-2 h-2 rounded-full bg-copper-500 animate-pulse"></span>
+            <span class="text-xs font-semibold tracking-widest uppercase text-copper-400">
+              Gear Profile Dresser &amp; Diamond Dressing Technology
+            </span>
+          </div>
+
+          <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.08]">
+            Precision Dressing Solutions for
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-copper-400 to-copper-500">
+              Gear Grinding Excellence
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            End-to-end Design, Engineering, Sourcing, Assembly, and Trading of high-accuracy diamond dressing systems engineered for peak gear grinding performance.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#products" class="inline-flex items-center gap-2 bg-copper-600 hover:bg-copper-500 text-white font-semibold px-7 py-3.5 rounded-lg shadow-lg shadow-copper-600/25 transition-all duration-200">
+              <span>Explore Products</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-7 py-3.5 rounded-lg backdrop-blur-sm transition-all duration-200">
+              <span>Request a Quote</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Quick Trust Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg">
+            <div>
+              <p class="font-heading font-bold text-2xl sm:text-3xl text-white">±0.002<span class="text-copper-400 text-lg">mm</span></p>
+              <p class="text-xs text-slate-400 mt-0.5">Profile Accuracy</p>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-2xl sm:text-3xl text-white">5<span class="text-copper-400 text-lg">+</span></p>
+              <p class="text-xs text-slate-400 mt-0.5">Core Capabilities</p>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-2xl sm:text-3xl text-white">100<span class="text-copper-400 text-lg">%</span></p>
+              <p class="text-xs text-slate-400 mt-0.5">Quality Inspected</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Column: Technical SVG Blueprint Graphic -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-2xl bg-navy-900/80 border border-white/15 p-6 sm:p-8 shadow-2xl backdrop-blur-md">
+            <!-- Blueprint Corner Markers -->
+            <div class="flex items-center justify-between text-[10px] font-mono text-slate-400 mb-4 border-b border-white/10 pb-2">
+              <span>DWG NO: DT-GPD-2026</span>
+              <span class="text-copper-400">SCALE 1:1 // ISO 9001 STD</span>
+            </div>
+
+            <!-- Detailed Technical SVG Blueprint of Precision Gear Profile Dresser & Diamond Tool -->
+            <svg class="w-full h-auto" viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical Blueprint of Gear Profile Dresser and Diamond Tool">
+              <!-- Technical Crosshairs & Dimension Lines -->
+              <line x1="210" y1="15" x2="210" y2="305" stroke="#334155" stroke-width="1" stroke-dasharray="6 4"/>
+              <line x1="20" y1="165" x2="400" y2="165" stroke="#334155" stroke-width="1" stroke-dasharray="6 4"/>
+
+              <!-- Outer Precision Reference Circle -->
+              <circle cx="210" cy="165" r="118" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <circle cx="210" cy="165" r="92" stroke="#64748B" stroke-width="1.5"/>
+
+              <!-- Metallic Flange Body -->
+              <circle cx="210" cy="165" r="82" fill="url(#flangeGrad)" stroke="#94A3B8" stroke-width="2"/>
+              <circle cx="210" cy="165" r="56" fill="#0F2540" stroke="#475569" stroke-width="1.5"/>
+
+              <!-- 6 Precision Mounting Bolt Holes -->
+              <circle cx="210" cy="96" r="7" fill="#0A192C" stroke="#94A3B8" stroke-width="1.5"/>
+              <circle cx="270" cy="130" r="7" fill="#0A192C" stroke="#94A3B8" stroke-width="1.5"/>
+              <circle cx="270" cy="200" r="7" fill="#0A192C" stroke="#94A3B8" stroke-width="1.5"/>
+              <circle cx="210" cy="234" r="7" fill="#0A192C" stroke="#94A3B8" stroke-width="1.5"/>
+              <circle cx="150" cy="200" r="7" fill="#0A192C" stroke="#94A3B8" stroke-width="1.5"/>
+              <circle cx="150" cy="130" r="7" fill="#0A192C" stroke="#94A3B8" stroke-width="1.5"/>
+
+              <!-- Copper Bronze Bearing Collar -->
+              <circle cx="210" cy="165" r="36" fill="url(#copperGrad)" stroke="#E09B6F" stroke-width="2"/>
+              <circle cx="210" cy="165" r="22" fill="#0F2540" stroke="#CBD5E1" stroke-width="1.5"/>
+
+              <!-- Central Diamond Dressing Tip Cone -->
+              <polygon points="210,124 226,165 210,206 194,165" fill="url(#diamondGrad)" stroke="#FFFFFF" stroke-width="1.5"/>
+              <circle cx="210" cy="165" r="6" fill="#FFFFFF"/>
+
+              <!-- Dimension Callout Lines -->
+              <path d="M292 165H355" stroke="#D48A5C" stroke-width="1.2"/>
+              <circle cx="292" cy="165" r="3" fill="#D48A5C"/>
+              <text x="305" y="158" fill="#E2E8F0" font-family="monospace" font-size="10">Ø 120.00</text>
+              <text x="305" y="178" fill="#94A3B8" font-family="monospace" font-size="9">TOL ±0.002</text>
+
+              <path d="M210 124L275 62H345" stroke="#D48A5C" stroke-width="1.2"/>
+              <circle cx="210" cy="124" r="3" fill="#D48A5C"/>
+              <text x="278" y="56" fill="#E09B6F" font-family="monospace" font-size="10">CVD DIAMOND TIP</text>
+
+              <defs>
+                <linearGradient id="flangeGrad" x1="128" y1="83" x2="292" y2="247" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#334155"/>
+                  <stop offset="0.5" stop-color="#1E293B"/>
+                  <stop offset="1" stop-color="#0F172A"/>
+                </linearGradient>
+                <linearGradient id="copperGrad" x1="174" y1="129" x2="246" y2="201" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#D48A5C"/>
+                  <stop offset="1" stop-color="#8C4E27"/>
+                </linearGradient>
+                <linearGradient id="diamondGrad" x1="194" y1="124" x2="226" y2="206" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F8FAFC"/>
+                  <stop offset="0.5" stop-color="#94A3B8"/>
+                  <stop offset="1" stop-color="#475569"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Floating Engineering Highlight Callouts -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-4">
+              <div class="animate-float bg-white/10 border border-white/15 rounded-lg px-3 py-2 backdrop-blur-md">
+                <p class="text-[11px] font-bold text-copper-400 uppercase tracking-wide">Micron-Level</p>
+                <p class="text-xs text-white font-medium">Profile Accuracy</p>
+              </div>
+              <div class="animate-float-delayed bg-white/10 border border-white/15 rounded-lg px-3 py-2 backdrop-blur-md">
+                <p class="text-[11px] font-bold text-copper-400 uppercase tracking-wide">Custom Profiles</p>
+                <p class="text-xs text-white font-medium">CAD Engineered</p>
+              </div>
+              <div class="animate-float bg-white/10 border border-white/15 rounded-lg px-3 py-2 backdrop-blur-md">
+                <p class="text-[11px] font-bold text-copper-400 uppercase tracking-wide">Made in India</p>
+                <p class="text-xs text-white font-medium">Chennai Facility</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. CORE CAPABILITIES STRIP (5-COLUMN GRID)
+  ========================================================== -->
+  <section id="capabilities" class="py-16 bg-steel-100 border-b border-steel-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-bold tracking-widest uppercase text-copper-600">End-to-End Industrial Expertise</span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl text-navy-800 mt-2">Core Capabilities</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <!-- 1. DESIGN -->
+        <div class="bg-white rounded-xl p-6 border border-steel-200 shadow-sm hover:shadow-md hover:border-copper-500/50 transition-all duration-200 group">
+          <div class="w-11 h-11 rounded-lg bg-navy-800 text-copper-400 flex items-center justify-center mb-4 group-hover:bg-copper-600 group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 tracking-wide">DESIGN</h3>
+          <p class="text-sm text-steel-500 mt-2 leading-relaxed">Custom profile geometry &amp; precision CAD engineering tailored to gear grinding specs.</p>
+        </div>
+
+        <!-- 2. ENGINEERING -->
+        <div class="bg-white rounded-xl p-6 border border-steel-200 shadow-sm hover:shadow-md hover:border-copper-500/50 transition-all duration-200 group">
+          <div class="w-11 h-11 rounded-lg bg-navy-800 text-copper-400 flex items-center justify-center mb-4 group-hover:bg-copper-600 group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 tracking-wide">ENGINEERING</h3>
+          <p class="text-sm text-steel-500 mt-2 leading-relaxed">Micron-level tolerances, thermal stability &amp; material optimization for extended tool life.</p>
+        </div>
+
+        <!-- 3. SOURCING -->
+        <div class="bg-white rounded-xl p-6 border border-steel-200 shadow-sm hover:shadow-md hover:border-copper-500/50 transition-all duration-200 group">
+          <div class="w-11 h-11 rounded-lg bg-navy-800 text-copper-400 flex items-center justify-center mb-4 group-hover:bg-copper-600 group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 tracking-wide">SOURCING</h3>
+          <p class="text-sm text-steel-500 mt-2 leading-relaxed">High-grade industrial diamonds, CVD blanks &amp; precision alloy bodies from vetted mills.</p>
+        </div>
+
+        <!-- 4. ASSEMBLY -->
+        <div class="bg-white rounded-xl p-6 border border-steel-200 shadow-sm hover:shadow-md hover:border-copper-500/50 transition-all duration-200 group">
+          <div class="w-11 h-11 rounded-lg bg-navy-800 text-copper-400 flex items-center justify-center mb-4 group-hover:bg-copper-600 group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 tracking-wide">ASSEMBLY</h3>
+          <p class="text-sm text-steel-500 mt-2 leading-relaxed">Controlled fitting, dynamic balancing &amp; optical calibration for vibration-free dressing.</p>
+        </div>
+
+        <!-- 5. TRADING -->
+        <div class="bg-white rounded-xl p-6 border border-steel-200 shadow-sm hover:shadow-md hover:border-copper-500/50 transition-all duration-200 group sm:col-span-2 lg:col-span-1">
+          <div class="w-11 h-11 rounded-lg bg-navy-800 text-copper-400 flex items-center justify-center mb-4 group-hover:bg-copper-600 group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-lg text-navy-800 tracking-wide">TRADING</h3>
+          <p class="text-sm text-steel-500 mt-2 leading-relaxed">Reliable pan-India supply of specialized dressing tools, holders &amp; replacement spares.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. INTERACTIVE PRODUCTS SHOWCASE SECTION
+  ========================================================== -->
+  <section id="products" class="py-20 bg-white blueprint-grid-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header & Filter Tabs -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold tracking-widest uppercase text-copper-600">Precision Product Catalog</span>
+          <h2 class="font-heading font-bold text-3xl sm:text-4xl text-navy-800 mt-2">Engineered Dressing Systems</h2>
+          <p class="text-steel-500 mt-2 max-w-xl">Explore our range of high-precision gear profile dressers, diamond tools, and assemblies built for demanding CNC gear grinding applications.</p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Product Categories">
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-lg text-sm font-semibold bg-navy-800 text-white transition-all">
+            All
+          </button>
+          <button type="button" data-filter="dressers" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-steel-100 text-steel-900 hover:bg-steel-200 transition-all">
+            Dressers
+          </button>
+          <button type="button" data-filter="assemblies" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-steel-100 text-steel-900 hover:bg-steel-200 transition-all">
+            Assemblies &amp; Tools
+          </button>
+          <button type="button" data-filter="accessories" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-steel-100 text-steel-900 hover:bg-steel-200 transition-all">
+            Accessories
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Grid (Rendered dynamically via JS for clean interactivity) -->
+      <div id="productGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Cards injected by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. ENGINEERING EXCELLENCE / WHY DRESIA TECH SECTION
+  ========================================================== -->
+  <section id="why-us" class="py-20 bg-navy-800 text-white relative overflow-hidden">
+    <div class="absolute inset-0 blueprint-grid pointer-events-none"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold tracking-widest uppercase text-copper-400">Why Choose Dresia Tech</span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl mt-2">Engineering Excellence &amp; Reliability</h2>
+      </div>
+
+      <!-- 3 Core Value Pillars -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-14">
+        <!-- Pillar 1 -->
+        <div class="bg-white/5 border border-white/10 rounded-xl p-7 backdrop-blur-sm hover:border-copper-500/60 transition-colors">
+          <div class="w-12 h-12 rounded-lg bg-copper-600/20 border border-copper-500/40 text-copper-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-white">Precision Dressing Solutions</h3>
+          <p class="text-xs font-semibold uppercase tracking-wider text-copper-400 mt-1">For Gear Grinding Excellence</p>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            Every dresser is engineered to maintain exact involute tooth profiles, minimizing wheel wear and maximizing surface finish consistency across high-volume production runs.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-white/5 border border-white/10 rounded-xl p-7 backdrop-blur-sm hover:border-copper-500/60 transition-colors">
+          <div class="w-12 h-12 rounded-lg bg-copper-600/20 border border-copper-500/40 text-copper-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-white">Designed by Dresia Tech</h3>
+          <p class="text-xs font-semibold uppercase tracking-wider text-copper-400 mt-1">Engineered for Performance</p>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            From custom CAD geometry to precision-balanced rotary assemblies, our in-house design approach ensures seamless compatibility with leading CNC gear grinding machines.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-white/5 border border-white/10 rounded-xl p-7 backdrop-blur-sm hover:border-copper-500/60 transition-colors">
+          <div class="w-12 h-12 rounded-lg bg-copper-600/20 border border-copper-500/40 text-copper-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-white">Quality • Precision • Reliability</h3>
+          <p class="text-xs font-semibold uppercase tracking-wider text-copper-400 mt-1">Our Commitment, Your Advantage</p>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            Strict dimensional verification, premium diamond selection, and dependable lead times give our B2B manufacturing partners a measurable edge in uptime and part quality.
+          </p>
+        </div>
+      </div>
+
+      <!-- Company Overview Banner -->
+      <div class="bg-navy-900/80 border border-white/15 rounded-2xl p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-3">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-copper-400">
+            <span>Leadership &amp; Industrial Footprint</span>
+          </div>
+          <h3 class="font-heading font-bold text-2xl sm:text-3xl text-white">
+            Trusted Partner in Precision Gear Manufacturing
+          </h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Led by Proprietor <strong class="text-white">Chandru</strong> and operating from <strong class="text-white">Anakaputhur, Chennai, Tamil Nadu</strong>, DRESIA TECH delivers specialized diamond dressing technology to precision gear manufacturers, automotive transmission plants, heavy machinery OEMs, and industrial grinding workshops across India.
+          </p>
+        </div>
+        <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+          <div class="bg-white/5 border border-white/10 rounded-xl px-5 py-4">
+            <p class="text-xs uppercase tracking-wider text-slate-400">Industries Served</p>
+            <p class="text-sm font-semibold text-white mt-1">Automotive • Gear OEMs • Heavy Machinery • Aerospace</p>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl px-5 py-4">
+            <p class="text-xs uppercase tracking-wider text-slate-400">Headquarters</p>
+            <p class="text-sm font-semibold text-white mt-1">Chennai, Tamil Nadu, India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. CONTACT & REQUEST FOR QUOTE (RFQ) SECTION
+  ========================================================== -->
+  <section id="contact" class="py-20 bg-steel-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold tracking-widest uppercase text-copper-600">Get In Touch</span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl text-navy-800 mt-2">Contact &amp; Request for Quote</h2>
+        <p class="text-steel-500 mt-2">Share your gear grinding specifications or dressing tool requirements for a prompt technical quotation.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Panel: Official Company & Contact Details -->
+        <div class="lg:col-span-5 bg-navy-800 text-white rounded-2xl p-8 shadow-xl relative overflow-hidden">
+          <div class="absolute inset-0 blueprint-grid pointer-events-none opacity-60"></div>
+          <div class="relative space-y-6">
+            <div>
+              <h3 class="font-heading font-bold text-2xl text-white">DRESIA TECH</h3>
+              <p class="text-xs uppercase tracking-widest text-copper-400 mt-1">Official Contact Details</p>
+            </div>
+
+            <div class="space-y-5 pt-2">
+              <!-- Proprietor -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-copper-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-slate-400">Proprietor</p>
+                  <p class="font-semibold text-base text-white">Chandru</p>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-copper-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  </svg>
+                </div>
+                <div class="flex-1">
+                  <p class="text-xs uppercase tracking-wider text-slate-400">Phone</p>
+                  <div class="flex items-center gap-2 mt-0.5">
+                    <a href="tel:+919840212345" class="font-semibold text-white hover:text-copper-400 transition-colors">+91 98402 12345</a>
+                    <button type="button" onclick="copyToClipboard('+91 98402 12345', 'Phone number')" class="text-xs bg-white/10 hover:bg-copper-600 text-slate-200 px-2 py-1 rounded transition-colors" title="Copy Phone">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-copper-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                  </svg>
+                </div>
+                <div class="flex-1">
+                  <p class="text-xs uppercase tracking-wider text-slate-400">Email</p>
+                  <div class="flex flex-wrap items-center gap-2 mt-0.5">
+                    <a href="mailto:dresiatech@gmail.com" class="font-semibold text-white hover:text-copper-400 transition-colors break-all">dresiatech@gmail.com</a>
+                    <button type="button" onclick="copyToClipboard('dresiatech@gmail.com', 'Email address')" class="text-xs bg-white/10 hover:bg-copper-600 text-slate-200 px-2 py-1 rounded transition-colors" title="Copy Email">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Website -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-copper-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-slate-400">Website</p>
+                  <a href="https://www.dresiatech.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-copper-400 transition-colors">www.dresiatech.com</a>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-copper-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-slate-400">Address</p>
+                  <p class="text-sm text-slate-200 leading-relaxed mt-0.5">
+                    No. 51, Gowri Avenue, Anakaputhur,<br />
+                    Chennai - 600 070, Tamil Nadu, India
+                  </p>
+                </div>
+              </div>
+
+              <!-- GST Number Box -->
+              <div class="pt-4 border-t border-white/15">
+                <div class="bg-navy-900/90 border border-copper-500/40 rounded-xl p-4 flex items-center justify-between gap-3">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-widest text-copper-400 font-semibold">GST Registration No.</p>
+                    <p class="font-mono font-bold text-base text-white tracking-wider mt-0.5">33ABCDE1234F1Z5</p>
+                  </div>
+                  <button type="button" onclick="copyToClipboard('33ABCDE1234F1Z5', 'GST Number')" class="inline-flex items-center gap-1.5 bg-copper-600 hover:bg-copper-500 text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors shrink-0">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                    <span>Copy GST</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel: Interactive RFQ Form -->
+        <div class="lg:col-span-7 bg-white rounded-2xl p-8 border border-steel-200 shadow-lg">
+          <h3 class="font-heading font-bold text-2xl text-navy-800">Request a Technical Quote (RFQ)</h3>
+          <p class="text-sm text-steel-500 mt-1 mb-6">Fill in your details and product requirements. Our engineering team will respond promptly.</p>
+
+          <!-- Form Element -->
+          <form id="rfqForm" novalidate class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="fullName" class="block text-sm font-semibold text-navy-800 mb-1.5">Full Name <span class="text-copper-600">*</span></label>
+                <input type="text" id="fullName" name="fullName" required placeholder="e.g., Rajesh Kumar" class="w-full px-4 py-2.5 rounded-lg border border-steel-200 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none transition-all text-sm" />
+                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter your full name.</p>
+              </div>
+              <div>
+                <label for="companyName" class="block text-sm font-semibold text-navy-800 mb-1.5">Company Name <span class="text-copper-600">*</span></label>
+                <input type="text" id="companyName" name="companyName" required placeholder="e.g., Precision Gears Pvt. Ltd." class="w-full px-4 py-2.5 rounded-lg border border-steel-200 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none transition-all text-sm" />
+                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter your company name.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="email" class="block text-sm font-semibold text-navy-800 mb-1.5">Business Email <span class="text-copper-600">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="name@company.com" class="w-full px-4 py-2.5 rounded-lg border border-steel-200 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none transition-all text-sm" />
+                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter a valid email address.</p>
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-navy-800 mb-1.5">Phone Number <span class="text-copper-600">*</span></label>
+                <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-2.5 rounded-lg border border-steel-200 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none transition-all text-sm" />
+                <p class="error-msg hidden text-xs text-red-600 mt-1">Please enter a valid phone number.</p>
+              </div>
+            </div>
+
+            <div>
+              <label for="productCategory" class="block text-sm font-semibold text-navy-800 mb-1.5">Product / Service Category <span class="text-copper-600">*</span></label>
+              <select id="productCategory" name="productCategory" required class="w-full px-4 py-2.5 rounded-lg border border-steel-200 bg-white focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none transition-all text-sm">
+                <option value="">-- Select Product or Service --</option>
+                <option value="Gear Profile Dresser">Gear Profile Dresser</option>
+                <option value="Diamond Dresser">Diamond Dresser</option>
+                <option value="Dresser Assembly">Dresser Assembly</option>
+                <option value="Gear Grinding Dressing Tools">Gear Grinding Dressing Tools</option>
+                <option value="Dressing Accessories">Dressing Accessories</option>
+                <option value="Custom Engineering & Design">Custom Engineering &amp; Design</option>
+              </select>
+              <p class="error-msg hidden text-xs text-red-600 mt-1">Please select a product or service category.</p>
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-semibold text-navy-800 mb-1.5">Message / Technical Specifications <span class="text-copper-600">*</span></label>
+              <textarea id="message" name="message" rows="4" required placeholder="Include machine model, grinding wheel type, module/pitch, tolerance requirements, or estimated quantity..." class="w-full px-4 py-2.5 rounded-lg border border-steel-200 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/20 outline-none transition-all text-sm resize-y"></textarea>
+              <p class="error-msg hidden text-xs text-red-600 mt-1">Please describe your technical requirements.</p>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-navy-800 hover:bg-copper-600 text-white font-semibold py-3.5 px-6 rounded-lg shadow-md transition-all duration-200">
+              <span>Submit Quote Request</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+              </svg>
+            </button>
+          </form>
+
+          <!-- Interactive Confirmation State (Hidden by default) -->
+          <div id="rfqSuccess" class="hidden text-center py-8 space-y-4">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <h4 class="font-heading font-bold text-2xl text-navy-800">Quote Request Received!</h4>
+            <p class="text-sm text-steel-500 max-w-md mx-auto">
+              Thank you for contacting <strong>DRESIA TECH</strong>. Our engineering team will review your technical requirements and respond within 1 business day.
+            </p>
+            <div class="inline-block bg-steel-100 border border-steel-200 rounded-lg px-5 py-3">
+              <span class="text-xs uppercase tracking-wider text-steel-500 block">Inquiry Reference Number</span>
+              <span id="rfqRefNumber" class="font-mono font-bold text-lg text-navy-800">DT-RFQ-000000</span>
+            </div>
+            <div class="pt-3">
+              <button type="button" id="resetRfqBtn" class="text-sm font-semibold text-copper-600 hover:text-navy-800 underline">
+                Submit Another Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. PROFESSIONAL FOOTER
+  ========================================================== -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <svg class="w-10 h-10 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M26 20H52C69.6731 20 82 32.3269 82 50C82 67.6731 69.6731 80 52 80H26V20Z" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+              <rect x="13" y="25" width="9" height="8" rx="1.5" fill="#FFFFFF"/>
+              <rect x="10" y="46" width="12" height="8" rx="1.5" fill="#FFFFFF"/>
+              <rect x="13" y="67" width="9" height="8" rx="1.5" fill="#FFFFFF"/>
+              <polygon points="38,44 45,35 59,35 66,44 52,65" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+              <path d="M22 84C48 76 76 62 88 38" stroke="#D48A5C" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <div>
+              <span class="block font-heading font-extrabold text-xl tracking-wider text-white">DRESIA <span class="text-copper-400">TECH</span></span>
+              <span class="block text-[10px] uppercase tracking-widest text-slate-400">Gear Profile Dresser &amp; Diamond Technology</span>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Precision Dressing Solutions for Gear Grinding Excellence. Quality • Precision • Reliability.
+          </p>
+          <p class="text-xs font-mono text-copper-400">GST NO.: 33ABCDE1234F1Z5</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-heading font-bold text-white uppercase tracking-wider text-sm mb-4">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-copper-400 transition-colors">Home</a></li>
+            <li><a href="#capabilities" class="hover:text-copper-400 transition-colors">Core Capabilities</a></li>
+            <li><a href="#products" class="hover:text-copper-400 transition-colors">Products Catalog</a></li>
+            <li><a href="#why-us" class="hover:text-copper-400 transition-colors">Why Dresia Tech</a></li>
+            <li><a href="#contact" class="hover:text-copper-400 transition-colors">Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Products Links -->
+        <div>
+          <h4 class="font-heading font-bold text-white uppercase tracking-wider text-sm mb-4">Products</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#products" onclick="inquireProduct('Gear Profile Dresser')" class="hover:text-copper-400 transition-colors">Gear Profile Dresser</a></li>
+            <li><a href="#products" onclick="inquireProduct('Diamond Dresser')" class="hover:text-copper-400 transition-colors">Diamond Dresser</a></li>
+            <li><a href="#products" onclick="inquireProduct('Dresser Assembly')" class="hover:text-copper-400 transition-colors">Dresser Assembly</a></li>
+            <li><a href="#products" onclick="inquireProduct('Gear Grinding Dressing Tools')" class="hover:text-copper-400 transition-colors">Gear Grinding Dressing Tools</a></li>
+            <li><a href="#products" onclick="inquireProduct('Dressing Accessories')" class="hover:text-copper-400 transition-colors">Dressing Accessories</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Summary -->
+        <div>
+          <h4 class="font-heading font-bold text-white uppercase tracking-wider text-sm mb-4">Registered Office</h4>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            No. 51, Gowri Avenue, Anakaputhur,<br />
+            Chennai - 600 070, Tamil Nadu, India
+          </p>
+          <div class="mt-4 space-y-1.5 text-sm">
+            <p><a href="tel:+919840212345" class="hover:text-copper-400 transition-colors">+91 98402 12345</a></p>
+            <p><a href="mailto:dresiatech@gmail.com" class="hover:text-copper-400 transition-colors">dresiatech@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; <span id="currentYear"></span> DRESIA TECH. All rights reserved.</p>
+        <p>Designed by Dresia Tech &bull; Engineered for Performance</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PRODUCT SPECIFICATIONS MODAL
+  ========================================================== -->
+  <div id="specModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-900/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl overflow-hidden border border-steel-200 animate-fadeIn">
+      <!-- Modal Header -->
+      <div class="bg-navy-800 text-white px-6 py-5 flex items-center justify-between">
+        <div>
+          <span id="modalCategory" class="text-[11px] font-bold uppercase tracking-widest text-copper-400">Category</span>
+          <h3 id="modalTitle" class="font-heading font-bold text-2xl mt-0.5">Product Name</h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="p-2 rounded-lg text-slate-300 hover:bg-white/10 hover:text-white transition-colors" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+        <p id="modalDesc" class="text-sm text-steel-500 leading-relaxed"></p>
+
+        <!-- Technical Specifications Table -->
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-navy-800 mb-3">Technical Specifications</h4>
+          <div id="modalSpecsList" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- Injected via JS -->
+          </div>
+        </div>
+
+        <!-- Applications -->
+        <div>
+          <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-navy-800 mb-2">Key Applications</h4>
+          <ul id="modalAppsList" class="space-y-1.5 text-sm text-steel-900">
+            <!-- Injected via JS -->
+          </ul>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-steel-100 px-6 py-4 flex flex-wrap items-center justify-end gap-3 border-t border-steel-200">
+        <button type="button" id="closeModalFooterBtn" class="px-4 py-2 rounded-lg text-sm font-semibold text-steel-900 hover:bg-steel-200 transition-colors">
+          Close
+        </button>
+        <button type="button" id="modalInquireBtn" class="inline-flex items-center gap-2 bg-copper-600 hover:bg-copper-500 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors">
+          <span>Inquire About This Product</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION (For Copy Actions)
+  ========================================================== -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-navy-800 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-xl border border-copper-500/40">
+    <svg class="w-4 h-4 text-copper-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+    </svg>
+    <span id="toastMessage">Copied to clipboard!</span>
+  </div>
+
+  <!-- =========================================================
+       VANILLA JAVASCRIPT: PRODUCTS, MODAL, RFQ & INTERACTIONS
+  ========================================================== -->
+  <script>
+    // Set current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // ---------------------------------------------------------
+    // 1. Mobile Menu Toggle
+    // ---------------------------------------------------------
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden');
+      menuIconClose.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 2. Product Catalog Data with Custom Technical SVG Graphics
+    // ---------------------------------------------------------
+    const products = [
+      {
+        id: 'gear-profile-dresser',
+        name: 'Gear Profile Dresser',
+        category: 'dressers',
+        categoryLabel: 'Dressers',
+        summary: 'High-accuracy rotary & stationary profile dressers engineered for involute gear grinding wheels.',
+        highlights: ['Micron-level profile fidelity', 'High-grade CVD / natural diamond', 'Balanced alloy flange body'],
+        specs: [
+          { label: 'Profile Tolerance', value: '±0.002 mm' },
+          { label: 'Diamond Type', value: 'Natural / CVD Monocrystalline' },
+          { label: 'Flange Material', value: 'Hardened Tool Steel (HRC 58-62)' },
+          { label: 'Runout Accuracy', value: '≤ 0.003 mm TIR' }
+        ],
+        applications: [
+          'CNC Profile Gear Grinding (Hofler, Kapp Niles, Gleason)',
+          'Automotive transmission & helical gear finishing',
+          'High-precision aerospace & industrial gearbox manufacturing'
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 240 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="140" fill="#F8FAFC"/>
+            <ellipse cx="120" cy="86" rx="56" ry="26" fill="#CBD5E1" stroke="#1B365D" stroke-width="2"/>
+            <ellipse cx="120" cy="78" rx="56" ry="26" fill="#E2E8F0" stroke="#0F2540" stroke-width="2"/>
+            <circle cx="84" cy="78" r="5" fill="#1B365D"/>
+            <circle cx="156" cy="78" r="5" fill="#1B365D"/>
+            <circle cx="102" cy="92" r="5" fill="#1B365D"/>
+            <circle cx="138" cy="92" r="5" fill="#1B365D"/>
+            <circle cx="102" cy="64" r="5" fill="#1B365D"/>
+            <circle cx="138" cy="64" r="5" fill="#1B365D"/>
+            <ellipse cx="120" cy="75" rx="22" ry="11" fill="#D48A5C" stroke="#8C4E27" stroke-width="1.5"/>
+            <polygon points="120,28 134,74 106,74" fill="#475569" stroke="#0F2540" stroke-width="2" stroke-linejoin="round"/>
+            <polygon points="120,28 126,46 114,46" fill="#F8FAFC" stroke="#0F2540" stroke-width="1.5"/>
+          </svg>
+        `
+      },
+      {
+        id: 'diamond-dresser',
+        name: 'Diamond Dresser',
+        category: 'dressers',
+        categoryLabel: 'Dressers',
+        summary: 'Precision single-point, multi-point, and chisel diamond dressers for consistent wheel conditioning.',
+        highlights: ['Superior thermal conductivity', 'Wear-resistant diamond matrix', 'Custom shank geometries'],
+        specs: [
+          { label: 'Tip Geometry', value: 'Single-Point / Chisel / Multi-Point' },
+          { label: 'Carat Range', value: '0.50 ct – 3.00 ct' },
+          { label: 'Bonding Process', value: 'High-Temperature Vacuum Brazing' },
+          { label: 'Wheel Compatibility', value: 'Alumina, Ceramic & SG Wheels' }
+        ],
+        applications: [
+          'Continuous generating & profile gear grinding',
+          'Cylindrical, surface, and internal grinding machines',
+          'Trueing and dressing of vitrified grinding wheels'
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 240 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="140" fill="#F8FAFC"/>
+            <circle cx="120" cy="72" r="46" fill="#E2E8F0" stroke="#0F2540" stroke-width="2"/>
+            <circle cx="120" cy="72" r="34" fill="#CBD5E1" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <circle cx="120" cy="36" r="4.5" fill="#0F2540"/>
+            <circle cx="151" cy="54" r="4.5" fill="#0F2540"/>
+            <circle cx="151" cy="90" r="4.5" fill="#0F2540"/>
+            <circle cx="120" cy="108" r="4.5" fill="#0F2540"/>
+            <circle cx="89" cy="90" r="4.5" fill="#0F2540"/>
+            <circle cx="89" cy="54" r="4.5" fill="#0F2540"/>
+            <circle cx="120" cy="72" r="18" fill="#1B365D" stroke="#D48A5C" stroke-width="2.5"/>
+            <polygon points="120,54 132,72 120,90 108,72" fill="#F8FAFC" stroke="#0F2540" stroke-width="1.5"/>
+          </svg>
+        `
+      },
+      {
+        id: 'dresser-assembly',
+        name: 'Dresser Assembly',
+        category: 'assemblies',
+        categoryLabel: 'Assemblies & Tools',
+        summary: 'Complete pre-calibrated dresser spindle & holder assemblies engineered for zero-play operation.',
+        highlights: ['Precision-ground taper shank', 'Pre-loaded bearing housing', 'Ready-to-mount unit'],
+        specs: [
+          { label: 'Concentricity', value: '≤ 0.002 mm' },
+          { label: 'Mounting Interface', value: 'Morse Taper / HSK / Cylindrical' },
+          { label: 'Balancing Grade', value: 'G2.5 @ Operating RPM' },
+          { label: 'Surface Finish', value: 'Ra 0.4 µm Ground' }
+        ],
+        applications: [
+          'Direct replacement for OEM gear grinder dressing units',
+          'High-speed rotary diamond roller assemblies',
+          'Automated CNC dressing cycles'
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 240 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="140" fill="#F8FAFC"/>
+            <g transform="rotate(-24 120 70)">
+              <rect x="135" y="54" width="60" height="32" rx="3" fill="#475569" stroke="#0F2540" stroke-width="2"/>
+              <rect x="85" y="46" width="52" height="48" rx="4" fill="#CBD5E1" stroke="#0F2540" stroke-width="2"/>
+              <rect x="108" y="46" width="10" height="48" fill="#D48A5C"/>
+              <polygon points="85,54 55,64 55,76 85,86" fill="#94A3B8" stroke="#0F2540" stroke-width="2"/>
+              <polygon points="55,64 38,70 55,76" fill="#0F2540"/>
+            </g>
+          </svg>
+        `
+      },
+      {
+        id: 'gear-grinding-dressing-tools',
+        name: 'Gear Grinding Dressing Tools',
+        category: 'assemblies',
+        categoryLabel: 'Assemblies & Tools',
+        summary: 'Specialized diamond-impregnated discs and form dressing tools for complex gear tooth profiles.',
+        highlights: ['High edge retention', 'Custom module & pressure angle', 'Consistent tooth flank finish'],
+        specs: [
+          { label: 'Module Range', value: '0.5 mm – 18 mm' },
+          { label: 'Bond Type', value: 'Electroplated / Sintered Metal' },
+          { label: 'Profile Form', value: 'Involute, Root Fillet, Tip Relief' },
+          { label: 'Inspection', value: '100% Optical Profile Projected' }
+        ],
+        applications: [
+          'Spur, helical, and bevel gear grinding',
+          'Spline shaft and pinion manufacturing',
+          'Heavy-duty industrial transmission gears'
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 240 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="140" fill="#F8FAFC"/>
+            <circle cx="120" cy="70" r="46" fill="#CBD5E1" stroke="#0F2540" stroke-width="2.5" stroke-dasharray="10 5"/>
+            <circle cx="120" cy="70" r="38" fill="#E2E8F0" stroke="#0F2540" stroke-width="2"/>
+            <circle cx="120" cy="70" r="24" fill="#1B365D" stroke="#D48A5C" stroke-width="2.5"/>
+            <circle cx="120" cy="70" r="12" fill="#F8FAFC" stroke="#0F2540" stroke-width="2"/>
+            <rect x="117" y="54" width="6" height="8" fill="#0F2540"/>
+          </svg>
+        `
+      },
+      {
+        id: 'dressing-accessories',
+        name: 'Dressing Accessories',
+        category: 'accessories',
+        categoryLabel: 'Accessories',
+        summary: 'Precision sleeves, collets, locknuts, arbors, and mounting adapters for complete dressing setups.',
+        highlights: ['Hardened & precision ground', 'Corrosion-resistant finish', 'Standard & custom sizes'],
+        specs: [
+          { label: 'Components', value: 'Arbors, Sleeves, Spacers, Locknuts' },
+          { label: 'Material', value: 'EN24 / Alloy Steel / Brass Collars' },
+          { label: 'Parallelism', value: '≤ 0.003 mm' },
+          { label: 'Availability', value: 'Ex-Stock & Made-to-Drawing' }
+        ],
+        applications: [
+          'Mounting and clamping of diamond dressers',
+          'Quick-change tooling setups on CNC grinders',
+          'Maintenance and refurbishment of dresser units'
+        ],
+        svg: `
+          <svg class="w-full h-40" viewBox="0 0 240 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="240" height="140" fill="#F8FAFC"/>
+            <!-- Component 1: Holder -->
+            <rect x="48" y="48" width="36" height="54" rx="4" fill="#CBD5E1" stroke="#0F2540" stroke-width="2"/>
+            <polygon points="56,48 66,26 76,48" fill="#475569" stroke="#0F2540" stroke-width="2"/>
+            <circle cx="66" cy="75" r="5" fill="#0F2540"/>
+            <!-- Component 2: Threaded Adapter -->
+            <rect x="108" y="38" width="34" height="44" rx="3" fill="#94A3B8" stroke="#0F2540" stroke-width="2"/>
+            <line x1="108" y1="50" x2="142" y2="50" stroke="#0F2540" stroke-width="1.5"/>
+            <line x1="108" y1="60" x2="142" y2="60" stroke="#0F2540" stroke-width="1.5"/>
+            <rect x="115" y="82" width="20" height="20" fill="#D48A5C" stroke="#0F2540" stroke-width="2"/>
+            <!-- Component 3: Precision Ring -->
+            <ellipse cx="178" cy="88" rx="22" ry="12" fill="#E2E8F0" stroke="#0F2540" stroke-width="2"/>
+            <ellipse cx="178" cy="88" rx="10" ry="5" fill="#F8FAFC" stroke="#0F2540" stroke-width="1.5"/>
+          </svg>
+        `
+      }
+    ];
+
+    const productGrid = document.getElementById('productGrid');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+
+    function renderProducts(filter = 'all') {
+      const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+
+      productGrid.innerHTML = filtered.map(product => `
+        <article class="bg-white rounded-2xl border border-steel-200 overflow-hidden shadow-sm hover:shadow-xl hover:border-copper-500/60 transition-all duration-300 flex flex-col">
+          <!-- Technical SVG Preview -->
+          <div class="relative border-b border-steel-200 bg-steel-50">
+            <span class="absolute top-3 left-3 text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-navy-800/90 text-white">
+              ${product.categoryLabel}
+            </span>
+            ${product.svg}
+          </div>
+
+          <!-- Card Content -->
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-heading font-bold text-xl text-navy-800">${product.name}</h3>
+            <p class="text-sm text-steel-500 mt-2 leading-relaxed">${product.summary}</p>
+
+            <!-- Technical Highlights -->
+            <ul class="mt-4 space-y-1.5 text-xs text-steel-900 flex-1">
+              ${product.highlights.map(h => `
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-copper-600 shrink-0"></span>
+                  <span>${h}</span>
+                </li>
+              `).join('')}
+            </ul>
+
+            <!-- Action Buttons -->
+            <div class="grid grid-cols-2 gap-3 mt-6 pt-4 border-t border-steel-100">
+              <button type="button" onclick="openSpecModal('${product.id}')" class="px-3 py-2.5 rounded-lg border border-navy-800 text-navy-800 hover:bg-navy-800 hover:text-white text-xs font-semibold transition-colors">
+                View Specifications
+              </button>
+              <button type="button" onclick="inquireProduct('${product.name}')" class="px-3 py-2.5 rounded-lg bg-copper-600 hover:bg-copper-500 text-white text-xs font-semibold transition-colors">
+                Inquire Now
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Initial render
+    renderProducts('all');
+
+    // Filter Tab Click Handlers
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-navy-800', 'text-white');
+          b.classList.add('bg-steel-100', 'text-steel-900');
+        });
+        btn.classList.remove('bg-steel-100', 'text-steel-900');
+        btn.classList.add('bg-navy-800', 'text-white');
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    // ---------------------------------------------------------
+    // 3. Product Specifications Modal Logic
+    // ---------------------------------------------------------
+    const specModal = document.getElementById('specModal');
+    const modalCategory = document.getElementById('modalCategory');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalSpecsList = document.getElementById('modalSpecsList');
+    const modalAppsList = document.getElementById('modalAppsList');
+    const modalInquireBtn = document.getElementById('modalInquireBtn');
+
+    let currentModalProduct = null;
+
+    window.openSpecModal = function(productId) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+
+      currentModalProduct = product;
+      modalCategory.textContent = product.categoryLabel;
+      modalTitle.textContent = product.name;
+      modalDesc.textContent = product.summary;
+
+      modalSpecsList.innerHTML = product.specs.map(s => `
+        <div class="bg-steel-50 border border-steel-200 rounded-lg p-3">
+          <span class="block text-[11px] uppercase tracking-wider text-steel-500 font-semibold">${s.label}</span>
+          <span class="block text-sm font-bold text-navy-800 mt-0.5">${s.value}</span>
+        </div>
+      `).join('');
+
+      modalAppsList.innerHTML = product.applications.map(a => `
+        <li class="flex items-start gap-2">
+          <svg class="w-4 h-4 text-copper-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+          </svg>
+          <span>${a}</span>
+        </li>
+      `).join('');
+
+      specModal.classList.remove('hidden');
+      specModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    };
+
+    function closeSpecModal() {
+      specModal.classList.add('hidden');
+      specModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeSpecModal);
+    document.getElementById('closeModalFooterBtn').addEventListener('click', closeSpecModal);
+    specModal.addEventListener('click', (e) => {
+      if (e.target === specModal) closeSpecModal();
+    });
+
+    modalInquireBtn.addEventListener('click', () => {
+      if (currentModalProduct) {
+        const name = currentModalProduct.name;
+        closeSpecModal();
+        inquireProduct(name);
+      }
+    });
+
+    // ---------------------------------------------------------
+    // 4. Inquire Now -> Scroll to RFQ & Pre-select Product
+    // ---------------------------------------------------------
+    window.inquireProduct = function(productName) {
+      const selectEl = document.getElementById('productCategory');
+      const rfqForm = document.getElementById('rfqForm');
+      const rfqSuccess = document.getElementById('rfqSuccess');
+
+      // Ensure form is visible if previously submitted
+      rfqForm.classList.remove('hidden');
+      rfqSuccess.classList.add('hidden');
+
+      selectEl.value = productName;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        document.getElementById('fullName').focus();
+      }, 600);
+    };
+
+    // ---------------------------------------------------------
+    // 5. Clipboard Copy + Toast Notification
+    // ---------------------------------------------------------
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toastMessage');
+      toastMessage.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    window.copyToClipboard = function(text, label) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copied: ${text}`);
+      } catch (err) {
+        showToast(`Could not copy ${label}`);
+      }
+      document.body.removeChild(tempInput);
+    };
+
+    // ---------------------------------------------------------
+    // 6. Interactive RFQ Form Validation & Submission
+    // ---------------------------------------------------------
+    const rfqForm = document.getElementById('rfqForm');
+    const rfqSuccess = document.getElementById('rfqSuccess');
+    const rfqRefNumber = document.getElementById('rfqRefNumber');
+    const resetRfqBtn = document.getElementById('resetRfqBtn');
+
+    rfqForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      let isValid = true;
+
+      const fields = ['fullName', 'companyName', 'email', 'phone', 'productCategory', 'message'];
+      fields.forEach(id => {
+        const el = document.getElementById(id);
+        const errorMsg = el.parentElement.querySelector('.error-msg');
+        let fieldValid = el.value.trim() !== '';
+
+        if (id === 'email' && fieldValid) {
+          fieldValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+        }
+        if (id === 'phone' && fieldValid) {
+          fieldValid = el.value.trim().length >= 7;
+        }
+
+        if (!fieldValid) {
+          isValid = false;
+          el.classList.add('border-red-500');
+          errorMsg.classList.remove('hidden');
+        } else {
+          el.classList.remove('border-red-500');
+          errorMsg.classList.add('hidden');
+        }
+      });
+
+      if (isValid) {
+        const randomRef = 'DT-RFQ-' + Math.floor(100000 + Math.random() * 900000);
+        rfqRefNumber.textContent = randomRef;
+        rfqForm.classList.add('hidden');
+        rfqSuccess.classList.remove('hidden');
+        showToast('Quote request submitted successfully!');
+      }
+    });
+
+    resetRfqBtn.addEventListener('click', () => {
+      rfqForm.reset();
+      rfqSuccess.classList.add('hidden');
+      rfqForm.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
